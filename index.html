@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Antioqueñidad: Cultura y Tradiciones de Medellín</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+        }
+        .header-font {
+            font-family: 'Merriweather', serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #065f46 0%, #059669 50%, #10b981 100%);
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .section-spacing {
+            margin-bottom: 4rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header Section -->
+    <div class="gradient-bg text-white py-16">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h1 class="header-font text-5xl md:text-6xl font-bold mb-6 text-shadow">La Antioqueñidad</h1>
+            <p class="text-xl md:text-2xl mb-8 text-shadow">Cultura y Tradiciones de Medellín</p>
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="bg-white bg-opacity-20 p-6 rounded-lg backdrop-blur-sm">
+                    <i class="fas fa-utensils text-4xl mb-4"></i>
+                    <h3 class="text-xl font-semibold">Gastronomía</h3>
+                    <p>Sabores auténticos paisas</p>
+                </div>
+                <div class="bg-white bg-opacity-20 p-6 rounded-lg backdrop-blur-sm">
+                    <i class="fas fa-landmark text-4xl mb-4"></i>
+                    <h3 class="text-xl font-semibold">Historia</h3>
+                    <p>Raíces y tradiciones</p>
+                </div>
+                <div class="bg-white bg-opacity-20 p-6 rounded-lg backdrop-blur-sm">
+                    <i class="fas fa-mountain text-4xl mb-4"></i>
+                    <h3 class="text-xl font-semibold">Lugares</h3>
+                    <p>Paisajes emblemáticos</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="max-w-6xl mx-auto px-6 py-12">
+        
+        <!-- Introducción -->
+        <section class="section-spacing">
+            <div class="bg-white rounded-xl shadow-lg p-8 card-hover">
+                <h2 class="header-font text-3xl font-bold text-gray-800 mb-6 text-center">
+                    <i class="fas fa-heart text-green-600 mr-3"></i>La Esencia Paisa
+                </h2>
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <p class="text-lg text-gray-700 mb-4">
+                            La antioqueñidad es más que una identidad regional; es un modo de vida que se caracteriza por el empuje, la hospitalidad, y el orgullo por las tradiciones. Los paisas, habitantes de Antioquia, han forjado una cultura única que se manifiesta en cada aspecto de la vida cotidiana.
+                        </p>
+                        <p class="text-lg text-gray-700">
+                            Desde las montañas verdes que abrazan a Medellín hasta los sabores intensos de la bandeja paisa, la cultura antioqueña es un tesoro que se preserva y se vive con pasión.
+                        </p>
+                    </div>
+                    <div class="text-center">
+                        <img src="https://cdn.pixabay.com/photo/2017/06/16/23/46/medellin-2410739_1280.jpg" 
+                             alt="Vista panorámica de Medellín" 
+                             class="rounded-lg shadow-md w-full h-64 object-cover">
+                        <p class="text-sm text-gray-600 mt-2">Medellín, la Ciudad de la Eterna Primavera</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gastronomía -->
+        <section class="section-spacing">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <h2 class="header-font text-3xl font-bold text-gray-800 mb-8 text-center">
+                    <i class="fas fa-utensils text-orange-600 mr-3"></i>Gastronomía Antioqueña
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div class="card-hover bg-gray-50 p-6 rounded-lg">
+                        <img src="https://www.mycolombianrecipes.com/wp-content/uploads/2009/08/Receta-de-Bandeja-Paisa.jpg" 
+                             alt="Bandeja Paisa" 
+                             class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Bandeja Paisa</h3>
+                        <p class="text-gray-700 mb-4">
+                            El plato más emblemático de Antioquia. Una abundante combinación que incluye frijoles, arroz, carne molida, chicharrón, chorizo, morcilla, huevo frito, plátano maduro, aguacate y arepa.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm">Tradicional</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Abundante</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Patrimonio</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-hover bg-gray-50 p-6 rounded-lg">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/Bandeja_paisa%2C_plato_Colombiano.jpg" 
+                             alt="Ingredientes de la Bandeja Paisa" 
+                             class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Otros Platos Típicos</h3>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-2"></i>Sancocho antioqueño</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-2"></i>Arepa de chócolo</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-2"></i>Mondongo</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-2"></i>Mazamorra con panela</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-2"></i>Natilla y buñuelos</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-orange-50 to-yellow-50 p-6 rounded-lg">
+                    <h4 class="text-xl font-semibold text-gray-800 mb-3">La Importancia Cultural de la Comida</h4>
+                    <p class="text-gray-700">
+                        La gastronomía antioqueña refleja la generosidad del pueblo paisa. Cada comida es una celebración de la abundancia de la tierra y la importancia de compartir en familia. Los ingredientes locales como el maíz, los frijoles y el plátano son la base de una cocina que alimenta tanto el cuerpo como el alma.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Historia y Cultura -->
+        <section class="section-spacing">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <h2 class="header-font text-3xl font-bold text-gray-800 mb-8 text-center">
+                    <i class="fas fa-book-open text-blue-600 mr-3"></i>Historia y Tradiciones
+                </h2>
+                
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="card-hover bg-gradient-to-br from-blue-50 to-indigo-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-users text-4xl text-blue-600 mb-4"></i>
+                        <h4 class="text-xl font-semibold mb-3">Colonización Antioqueña</h4>
+                        <p class="text-gray-700">
+                            Los paisas fueron pioneros en la colonización del centro y sur del país, llevando su cultura emprendedora a nuevos territorios.
+                        </p>
+                    </div>
+                    
+                    <div class="card-hover bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-hammer text-4xl text-green-600 mb-4"></i>
+                        <h4 class="text-xl font-semibold mb-3">Espíritu Emprendedor</h4>
+                        <p class="text-gray-700">
+                            La mentalidad comercial y empresarial ha sido una característica distintiva de los antioqueños a través de los siglos.
+                        </p>
+                    </div>
+                    
+                    <div class="card-hover bg-gradient-to-br from-purple-50 to-pink-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-church text-4xl text-purple-600 mb-4"></i>
+                        <h4 class="text-xl font-semibold mb-3">Tradición Religiosa</h4>
+                        <p class="text-gray-700">
+                            La fe católica profundamente arraigada ha moldeado las tradiciones y valores de la cultura paisa.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- El Carriel -->
+                <div class="grid md:grid-cols-2 gap-8 mb-6">
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">El Carriel: Símbolo de Identidad</h3>
+                        <p class="text-gray-700 mb-4">
+                            El carriel es mucho más que un accesorio; es un símbolo de la identidad paisa. Esta bolsa de cuero tradicionalmente llevada por los arrieros y campesinos antioqueños, representa la practicidad y el trabajo honrado.
+                        </p>
+                        <p class="text-gray-700 mb-4">
+                            Declarado Patrimonio Cultural de la Nación, el carriel contiene elementos simbólicos como la navaja, el pañuelo, las monedas y otros objetos que reflejan la vida rural antioqueña.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-sm">Patrimonio</span>
+                            <span class="bg-brown-100 text-brown-800 px-3 py-1 rounded-full text-sm">Tradición</span>
+                            <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Artesanía</span>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <img src="https://artesaniasdecolombia.com.co/Documentos/Catalogo/2600_carriel_g.png" 
+                             alt="Carriel Antioqueño" 
+                             class="w-full h-64 object-contain bg-gray-100 rounded-lg">
+                        <p class="text-sm text-gray-600 mt-2">Carriel tradicional antioqueño</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vestimenta Tradicional -->
+        <section class="section-spacing">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <h2 class="header-font text-3xl font-bold text-gray-800 mb-8 text-center">
+                    <i class="fas fa-tshirt text-red-600 mr-3"></i>Vestimenta Tradicional Paisa
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="card-hover bg-gradient-to-br from-red-50 to-pink-50 p-6 rounded-lg">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Mujer Paisa</h3>
+                        <ul class="text-gray-700 space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-circle text-red-500 mr-3 mt-2 text-xs"></i>
+                                <span><strong>Blusa blanca:</strong> De manga larga con bordados tradicionales</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-circle text-red-500 mr-3 mt-2 text-xs"></i>
+                                <span><strong>Falda negra:</strong> Con franjas de colores en la parte inferior</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-circle text-red-500 mr-3 mt-2 text-xs"></i>
+                                <span><strong>Pañoleta roja:</strong> Símbolo distintivo usado en la cabeza</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-circle text-red-500 mr-3 mt-2 text-xs"></i>
+                                <span><strong>Alpargatas:</strong> Calzado tradicional tejido</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-circle text-red-500 mr-3 mt-2 text-xs"></i>
+                                <span><strong>Accesorios:</strong> Collares de semillas y flores</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card-hover bg-gradient-to-br from-blue-50 to-cyan-50 p-6 rounded-lg">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Hombre Paisa</h3>
+                        <ul class="text-gray-700 space-y-3">
+                            <li class="flex items-start">
+                                <i class="fas fa-circle text-blue-500 mr-3 mt-2 text-xs"></i>
+                                <span><strong>Camisa blanca:</strong> De algodón, manga larga</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-circle text-blue-500 mr-3 mt-2 text-xs"></i>
+                                <span><strong>Pantalón negro:</strong> De dril, hasta la rodilla</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-circle text-blue-500 mr-3 mt-2 text-xs"></i>
+                                <span><strong>Sombrero aguadeño:</strong> De paja toquilla</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-circle text-blue-500 mr-3 mt-2 text-xs"></i>
+                                <span><strong>Pañuelo rojo:</strong> Al cuello como distintivo</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-circle text-blue-500 mr-3 mt-2 text-xs"></i>
+                                <span><strong>Carriel y alpargatas:</strong> Complementos esenciales</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mt-8 bg-gradient-to-r from-yellow-50 to-orange-50 p-6 rounded-lg">
+                    <p class="text-gray-700 text-center italic">
+                        "La vestimenta tradicional paisa no es solo ropa, es la expresión visible de una identidad que se mantiene viva en cada festividad y celebración cultural."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lugares Emblemáticos -->
+        <section class="section-spacing">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <h2 class="header-font text-3xl font-bold text-gray-800 mb-8 text-center">
+                    <i class="fas fa-map-marker-alt text-green-600 mr-3"></i>Lugares Emblemáticos
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div class="card-hover">
+                        <img src="https://bnbcolombia.com/wp-content/uploads/2025/04/PUEBLOS-PATRIMONIO-SANTA-FE-de-ANTIOQUIA-1-1.jpg" 
+                             alt="Santa Fe de Antioquia" 
+                             class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Pueblos Patrimonio</h3>
+                        <p class="text-gray-700 mb-4">
+                            Antioquia cuenta con hermosos pueblos patrimonio como Santa Fe de Antioquia, Jericó, Jardín y Salamina, que preservan la arquitectura colonial y las tradiciones paisas.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">Historia</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Arquitectura</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Turismo</span>
+                        </div>
+                    </div>
+                    
+                    <div class="card-hover">
+                        <img src="https://live.staticflickr.com/4015/4685753546_5a7975cd52_b.jpg" 
+                             alt="Montañas de Antioquia" 
+                             class="w-full h-48 object-cover rounded-lg mb-4">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-3">Paisaje Montañoso</h3>
+                        <p class="text-gray-700 mb-4">
+                            Las montañas antioqueñas han moldeado el carácter paisa. Este paisaje de cordilleras verdes es el hogar natural de una cultura forjada entre montañas y valles.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Naturaleza</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Clima</span>
+                            <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded-full text-sm">Geografía</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lista de lugares importantes -->
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-gradient-to-br from-green-50 to-emerald-50 p-4 rounded-lg text-center">
+                        <i class="fas fa-city text-3xl text-green-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800">Medellín</h4>
+                        <p class="text-sm text-gray-600">Ciudad de la eterna primavera</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-blue-50 to-sky-50 p-4 rounded-lg text-center">
+                        <i class="fas fa-church text-3xl text-blue-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800">Jardín</h4>
+                        <p class="text-sm text-gray-600">Pueblo colorido y acogedor</p>
+                    </div>
+                    <div class="bg-gradient-to-br from-yellow-50 to-amber-50 p-4 rounded-lg text-center">
+                        <i class="fas fa-mountain text-3xl text-yellow-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800">Guatapé</h4>
+                        <p class="text-sm text-gray-600">Pueblo de zócalos y colores</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Valores y Características -->
+        <section class="section-spacing">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <h2 class="header-font text-3xl font-bold text-gray-800 mb-8 text-center">
+                    <i class="fas fa-star text-purple-600 mr-3"></i>Valores y Características Paisas
+                </h2>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="card-hover bg-gradient-to-br from-purple-50 to-indigo-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-handshake text-4xl text-purple-600 mb-4"></i>
+                        <h4 class="text-xl font-semibold mb-2">Hospitalidad</h4>
+                        <p class="text-gray-700">Los paisas reciben a los visitantes con calidez y generosidad</p>
+                    </div>
+                    
+                    <div class="card-hover bg-gradient-to-br from-orange-50 to-red-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-rocket text-4xl text-orange-600 mb-4"></i>
+                        <h4 class="text-xl font-semibold mb-2">Empuje</h4>
+                        <p class="text-gray-700">Espíritu emprendedor y tenacidad para alcanzar los objetivos</p>
+                    </div>
+                    
+                    <div class="card-hover bg-gradient-to-br from-green-50 to-teal-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-family text-4xl text-green-600 mb-4"></i>
+                        <h4 class="text-xl font-semibold mb-2">Familia</h4>
+                        <p class="text-gray-700">Los lazos familiares son fundamentales en la cultura paisa</p>
+                    </div>
+                    
+                    <div class="card-hover bg-gradient-to-br from-blue-50 to-cyan-50 p-6 rounded-lg text-center">
+                        <i class="fas fa-briefcase text-4xl text-blue-600 mb-4"></i>
+                        <h4 class="text-xl font-semibold mb-2">Trabajo</h4>
+                        <p class="text-gray-700">El trabajo honrado es un valor fundamental y motivo de orgullo</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusión -->
+        <section class="section-spacing">
+            <div class="bg-gradient-to-r from-green-500 to-emerald-600 text-white rounded-xl shadow-lg p-8 text-center">
+                <h2 class="header-font text-3xl font-bold mb-6">
+                    <i class="fas fa-heart mr-3"></i>La Antioqueñidad Vive
+                </h2>
+                <p class="text-xl mb-6">
+                    La cultura paisa trasciende fronteras y generaciones, manteniendo viva la esencia de un pueblo orgulloso de sus raíces y tradiciones.
+                </p>
+                <div class="grid md:grid-cols-3 gap-6 mt-8">
+                    <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                        <i class="fas fa-globe-americas text-3xl mb-3"></i>
+                        <p class="font-semibold">Proyección Global</p>
+                        <p class="text-sm">Los paisas han llevado su cultura por el mundo</p>
+                    </div>
+                    <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                        <i class="fas fa-seedling text-3xl mb-3"></i>
+                        <p class="font-semibold">Tradición Viva</p>
+                        <p class="text-sm">Se transmite de generación en generación</p>
+                    </div>
+                    <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                        <i class="fas fa-trophy text-3xl mb-3"></i>
+                        <p class="font-semibold">Orgullo Regional</p>
+                        <p class="text-sm">Símbolo de identidad y pertenencia</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <p class="text-lg mb-2">
+                <i class="fas fa-map-marker-alt mr-2"></i>
+                Medellín, Antioquia - Colombia
+            </p>
+            <p class="text-gray-400">
+                "Pujanza, tradición y cultura en el corazón de los Andes colombianos"
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
